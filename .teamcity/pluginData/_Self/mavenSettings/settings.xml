@@ -1,0 +1,14 @@
+<settings>
+    <servers>
+        <server>
+            <id>nexus-snapshots</id>
+            <username>ci-deployer</username>
+            <password>123qweASD</password>
+        </server>
+        <server>
+            <id>nexus-releases</id>
+            <username>ci-deployer</username>
+            <password>123qweASD</password>
+        </server>
+    </servers>
+</settings>
